@@ -1,0 +1,17 @@
+# EmotiWave v1 — pinned requirements (Python 3.13, Kaggle)
+# Re-pinned 27 Nov 2026 after the first successful run. The original
+# pins (torch 2.5.1, pandas 2.1.4, ...) FAILED on Kaggle Python 3.13:
+# pandas==2.1.4 has no 3.13 wheel and its source build fails at
+# metadata generation, so nothing from that file installed. The run
+# used Kaggle's preinstalled packages below, and these are the
+# versions now pinned. On Python 3.12 the original pins may still
+# install; do not mix the two sets without re-verifying.
+torch==2.11.0
+numpy==2.1.3
+pandas==2.3.3
+scikit-learn==1.6.1
+scipy==1.16.3
+h5py==3.14.0
+pyyaml==6.0.3
+tqdm==4.67.3
+matplotlib==3.10.0
