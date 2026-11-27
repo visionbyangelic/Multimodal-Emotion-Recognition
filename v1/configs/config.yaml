@@ -1,0 +1,58 @@
+# EmotiWave v1 — flagship config. Every run saves a copy of this file
+# (with the seed filled in) next to its metrics, so a number is never
+# quoted without the config that produced it.
+task:
+  emotions: [Happy, Sad, Anger, Surprise, Disgust, Fear]
+  # SDK order is [sentiment, happy, sad, anger, surprise, disgust, fear];
+  # sentiment is dropped, the six emotions keep SDK order.
+  binarise_rule: "present iff intensity > 0"  # the CMU SDK's own rule
+  all_zero_policy: "keep as all-negative multi-label examples; count them, never map to Happy"
+
+data:
+  source: "huggingface:reeha-parkar/cmu-mosei-comp-seq"  # unofficial mirror; see DATA_AND_COMPUTE.md
+  kaggle_id: 6294994  # v0 source, for provenance
+  features:
+    text: {file: "CMU_MOSEI_TimestampedWordVectors.csd", dim: 300}
+    audio: {file: "CMU_MOSEI_COVAREP.csd", dim: 74}
+    visual: {file: "CMU_MOSEI_VisualFacet42.csd", dim: 35}  # NB2 stream; OpenFace2 (713-d) is the NB1/LSTM stream
+  pool_steps: 50          # temporal pooling with nanmean, per modality
+  max_len: null           # no head-truncation in v1; pooling covers the full clip
+
+split:
+  seed: 42
+  ratios: [0.8, 0.1, 0.1]  # train / val / test
+  group_by: "speaker"      # fall back to "video" if no speaker mapping is recoverable; prepare_data.py prints which
+  stratify: "iterative-multilabel"  # approximate; see splits.py
+  pos_weights_from: "train-only"
+
+model:
+  kind: "mean-pooled-transformer"  # honest name: 4 tokens ([CLS] + 3 modality means), self-attention
+  d_model: 256
+  nhead: 8
+  num_layers: 4
+  dropout: 0.3
+  modality_dropout_p: 0.3   # training only; at least one modality forced to survive
+  sequence_variant:         # ablated only AFTER the corrected 4-token number exists
+    enabled: false
+    tokens: 151             # 50+50+50+1 with positional encodings + attention mask
+    use_positional_encoding: true
+
+train:
+  seeds: [42, 7, 123]       # flagship number = mean +- std over these three
+  epochs: 100
+  early_stopping_patience: 15
+  scheduler: "ReduceLROnPlateau"
+  scheduler_patience: 5
+  lr: 0.00005
+  weight_decay: 0.01
+  batch_size: 32
+  optimiser: "AdamW"
+  loss: "BCEWithLogitsLoss"  # on BINARISED targets only; loss must stay >= 0
+  grad_clip: 1.0
+
+eval:
+  thresholds: "tuned-on-validation-only"  # per class, max per-class F1; report them
+  bootstrap_resamples: 2000
+  bootstrap_seed: 20261127
+  baselines: ["always-happy", "always-negative"]
+  ablation_configs: ["T+A+V", "T", "A", "V", "T+A", "T+V", "A+V"]
