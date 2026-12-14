@@ -1,0 +1,232 @@
+{
+  "per_seed": {
+    "42": {
+      "checkpoint": "control_seed42_best.pt",
+      "segment_level": {
+        "n": 1709,
+        "macro_f1": 0.3940209028677086,
+        "bootstrap_ci_95": [
+          0.3709685720428431,
+          0.4166804930629459
+        ],
+        "per_class_f1": {
+          "Happy": 0.7752675386444708,
+          "Sad": 0.4100418410041841,
+          "Anger": 0.3219954648526077,
+          "Surprise": 0.2795698924731183,
+          "Disgust": 0.3177570093457944,
+          "Fear": 0.25949367088607594
+        },
+        "supports": {
+          "Happy": 1056,
+          "Sad": 343,
+          "Anger": 242,
+          "Surprise": 136,
+          "Disgust": 131,
+          "Fear": 172
+        },
+        "thresholds": {
+          "Happy": 0.45,
+          "Sad": 0.3,
+          "Anger": 0.35,
+          "Surprise": 0.3,
+          "Disgust": 0.35,
+          "Fear": 0.25
+        },
+        "hamming_loss": 0.25287692607762824,
+        "always_happy_macro_f1": 0.12730560578661845,
+        "always_negative_macro_f1": 0.0
+      },
+      "video_level": {
+        "n": 276,
+        "macro_f1": 0.6263123603296404,
+        "bootstrap_ci_95": [
+          0.5935241580940606,
+          0.6560784556953129
+        ],
+        "per_class_f1": {
+          "Happy": 0.9230769230769231,
+          "Sad": 0.7105882352941177,
+          "Anger": 0.5133689839572193,
+          "Surprise": 0.5333333333333333,
+          "Disgust": 0.5076142131979695,
+          "Fear": 0.5698924731182796
+        },
+        "supports": {
+          "Happy": 235,
+          "Sad": 151,
+          "Anger": 113,
+          "Surprise": 87,
+          "Disgust": 73,
+          "Fear": 107
+        },
+        "thresholds": {
+          "Happy": 0.3,
+          "Sad": 0.15,
+          "Anger": 0.25,
+          "Surprise": 0.2,
+          "Disgust": 0.15,
+          "Fear": 0.1
+        },
+        "hamming_loss": 0.3713768115942029,
+        "always_happy_macro_f1": 0.1532941943900848,
+        "always_negative_macro_f1": 0.0
+      },
+      "n_val_videos": 249,
+      "n_test_videos": 276
+    },
+    "7": {
+      "checkpoint": "control_seed7_best.pt",
+      "segment_level": {
+        "n": 1709,
+        "macro_f1": 0.3819423617431245,
+        "bootstrap_ci_95": [
+          0.35896068236598283,
+          0.4036311661566272
+        ],
+        "per_class_f1": {
+          "Happy": 0.7738502470543519,
+          "Sad": 0.39568899153194764,
+          "Anger": 0.31775700934579443,
+          "Surprise": 0.27142857142857146,
+          "Disgust": 0.2845849802371542,
+          "Fear": 0.24834437086092717
+        },
+        "supports": {
+          "Happy": 1056,
+          "Sad": 343,
+          "Anger": 242,
+          "Surprise": 136,
+          "Disgust": 131,
+          "Fear": 172
+        },
+        "thresholds": {
+          "Happy": 0.3,
+          "Sad": 0.3,
+          "Anger": 0.25,
+          "Surprise": 0.3,
+          "Disgust": 0.3,
+          "Fear": 0.3
+        },
+        "hamming_loss": 0.26194655744099865,
+        "always_happy_macro_f1": 0.12730560578661845,
+        "always_negative_macro_f1": 0.0
+      },
+      "video_level": {
+        "n": 276,
+        "macro_f1": 0.6415215093079417,
+        "bootstrap_ci_95": [
+          0.6076132222152902,
+          0.6753322315079311
+        ],
+        "per_class_f1": {
+          "Happy": 0.9246031746031745,
+          "Sad": 0.7306666666666667,
+          "Anger": 0.6172839506172839,
+          "Surprise": 0.5447154471544715,
+          "Disgust": 0.4516129032258064,
+          "Fear": 0.5802469135802469
+        },
+        "supports": {
+          "Happy": 235,
+          "Sad": 151,
+          "Anger": 113,
+          "Surprise": 87,
+          "Disgust": 73,
+          "Fear": 107
+        },
+        "thresholds": {
+          "Happy": 0.25,
+          "Sad": 0.25,
+          "Anger": 0.15,
+          "Surprise": 0.15,
+          "Disgust": 0.15,
+          "Fear": 0.15
+        },
+        "hamming_loss": 0.35990338164251207,
+        "always_happy_macro_f1": 0.1532941943900848,
+        "always_negative_macro_f1": 0.0
+      },
+      "n_val_videos": 249,
+      "n_test_videos": 276
+    },
+    "123": {
+      "checkpoint": "control_seed123_best.pt",
+      "segment_level": {
+        "n": 1709,
+        "macro_f1": 0.3859709202913188,
+        "bootstrap_ci_95": [
+          0.36362642547997936,
+          0.4088883740904361
+        ],
+        "per_class_f1": {
+          "Happy": 0.7671121911705143,
+          "Sad": 0.38424326192121633,
+          "Anger": 0.35813953488372097,
+          "Surprise": 0.2504409171075838,
+          "Disgust": 0.3021582733812949,
+          "Fear": 0.2537313432835821
+        },
+        "supports": {
+          "Happy": 1056,
+          "Sad": 343,
+          "Anger": 242,
+          "Surprise": 136,
+          "Disgust": 131,
+          "Fear": 172
+        },
+        "thresholds": {
+          "Happy": 0.35,
+          "Sad": 0.3,
+          "Anger": 0.5,
+          "Surprise": 0.25,
+          "Disgust": 0.55,
+          "Fear": 0.25
+        },
+        "hamming_loss": 0.2985176516481373,
+        "always_happy_macro_f1": 0.12730560578661845,
+        "always_negative_macro_f1": 0.0
+      },
+      "video_level": {
+        "n": 276,
+        "macro_f1": 0.6460357693513719,
+        "bootstrap_ci_95": [
+          0.6120206270003442,
+          0.6768138783025895
+        ],
+        "per_class_f1": {
+          "Happy": 0.9197651663405088,
+          "Sad": 0.7212276214833759,
+          "Anger": 0.6166666666666667,
+          "Surprise": 0.5596707818930041,
+          "Disgust": 0.4882629107981221,
+          "Fear": 0.5706214689265536
+        },
+        "supports": {
+          "Happy": 235,
+          "Sad": 151,
+          "Anger": 113,
+          "Surprise": 87,
+          "Disgust": 73,
+          "Fear": 107
+        },
+        "thresholds": {
+          "Happy": 0.15,
+          "Sad": 0.25,
+          "Anger": 0.25,
+          "Surprise": 0.15,
+          "Disgust": 0.2,
+          "Fear": 0.15
+        },
+        "hamming_loss": 0.36835748792270534,
+        "always_happy_macro_f1": 0.1532941943900848,
+        "always_negative_macro_f1": 0.0
+      },
+      "n_val_videos": 249,
+      "n_test_videos": 276
+    }
+  },
+  "segment_mean_macro_f1": 0.3873113949673839,
+  "video_mean_macro_f1": 0.6379565463296514,
+  "note": "Same checkpoints, same probabilities. The only change is the scoring unit: mean segment probability per video, any-positive video labels, thresholds from aggregated validation videos."
+}

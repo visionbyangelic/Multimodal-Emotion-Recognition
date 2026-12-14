@@ -1,0 +1,40 @@
+{
+  "n": 1709,
+  "macro_f1": 0.3947726987627167,
+  "bootstrap_ci_95": [
+    0.37342559021447647,
+    0.4164133872762686
+  ],
+  "per_class_f1": {
+    "Happy": 0.7681217460953144,
+    "Sad": 0.4065040650406504,
+    "Anger": 0.3599320882852292,
+    "Surprise": 0.2585858585858586,
+    "Disgust": 0.3203125,
+    "Fear": 0.2551799345692476
+  },
+  "supports": {
+    "Happy": 1056,
+    "Sad": 343,
+    "Anger": 242,
+    "Surprise": 136,
+    "Disgust": 131,
+    "Fear": 172
+  },
+  "thresholds": {
+    "Happy": 0.45,
+    "Sad": 0.25,
+    "Anger": 0.25,
+    "Surprise": 0.25,
+    "Disgust": 0.45,
+    "Fear": 0.2
+  },
+  "hamming_loss": 0.29091086405305244,
+  "always_happy_macro_f1": 0.12730560578661845,
+  "always_negative_macro_f1": 0.0,
+  "seed": 42,
+  "checkpoint_epoch": 6,
+  "best_val_macro_f1_at_selection": 0.4259303387299657,
+  "val_macro_f1_with_final_thresholds": 0.4259303387299657,
+  "config_name": "full_nomoddrop"
+}

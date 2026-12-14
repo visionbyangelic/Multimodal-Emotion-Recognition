@@ -1,0 +1,40 @@
+{
+  "n": 1709,
+  "macro_f1": 0.36996484009880976,
+  "bootstrap_ci_95": [
+    0.3489610696112904,
+    0.3908018672742613
+  ],
+  "per_class_f1": {
+    "Happy": 0.7635372029606544,
+    "Sad": 0.36032093362509116,
+    "Anger": 0.3649906890130354,
+    "Surprise": 0.26737967914438504,
+    "Disgust": 0.2587412587412588,
+    "Fear": 0.2048192771084337
+  },
+  "supports": {
+    "Happy": 1056,
+    "Sad": 343,
+    "Anger": 242,
+    "Surprise": 136,
+    "Disgust": 131,
+    "Fear": 172
+  },
+  "thresholds": {
+    "Happy": 0.25,
+    "Sad": 0.25,
+    "Anger": 0.45,
+    "Surprise": 0.25,
+    "Disgust": 0.55,
+    "Fear": 0.25
+  },
+  "hamming_loss": 0.29022820362785257,
+  "always_happy_macro_f1": 0.12730560578661845,
+  "always_negative_macro_f1": 0.0,
+  "seed": 42,
+  "checkpoint_epoch": 19,
+  "best_val_macro_f1_at_selection": 0.40294837699547087,
+  "val_macro_f1_with_final_thresholds": 0.40294837699547087,
+  "config_name": "full_lr3e4"
+}

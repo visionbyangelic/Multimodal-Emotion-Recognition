@@ -1,0 +1,40 @@
+{
+  "n": 1709,
+  "macro_f1": 0.3207442994037579,
+  "bootstrap_ci_95": [
+    0.3062668660552024,
+    0.3343069348668643
+  ],
+  "per_class_f1": {
+    "Happy": 0.7638336347197107,
+    "Sad": 0.3797909407665505,
+    "Anger": 0.27204374572795625,
+    "Surprise": 0.14937759336099585,
+    "Disgust": 0.15982721382289417,
+    "Fear": 0.19959266802443992
+  },
+  "supports": {
+    "Happy": 1056,
+    "Sad": 343,
+    "Anger": 242,
+    "Surprise": 136,
+    "Disgust": 131,
+    "Fear": 172
+  },
+  "thresholds": {
+    "Happy": 0.05,
+    "Sad": 0.3,
+    "Anger": 0.25,
+    "Surprise": 0.25,
+    "Disgust": 0.2,
+    "Fear": 0.25
+  },
+  "hamming_loss": 0.46742734542617514,
+  "always_happy_macro_f1": 0.12730560578661845,
+  "always_negative_macro_f1": 0.0,
+  "seed": 7,
+  "checkpoint_epoch": 87,
+  "best_val_macro_f1_at_selection": 0.3447265610548352,
+  "val_macro_f1_with_final_thresholds": 0.3447265610548352,
+  "config_name": "audio_only"
+}

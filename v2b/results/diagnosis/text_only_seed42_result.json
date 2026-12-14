@@ -1,0 +1,40 @@
+{
+  "n": 1709,
+  "macro_f1": 0.384268614361029,
+  "bootstrap_ci_95": [
+    0.3638712404078382,
+    0.4039668035522702
+  ],
+  "per_class_f1": {
+    "Happy": 0.7753705815279363,
+    "Sad": 0.36888331242158096,
+    "Anger": 0.3623931623931624,
+    "Surprise": 0.2867132867132867,
+    "Disgust": 0.28865979381443296,
+    "Fear": 0.22359154929577466
+  },
+  "supports": {
+    "Happy": 1056,
+    "Sad": 343,
+    "Anger": 242,
+    "Surprise": 136,
+    "Disgust": 131,
+    "Fear": 172
+  },
+  "thresholds": {
+    "Happy": 0.35,
+    "Sad": 0.25,
+    "Anger": 0.4,
+    "Surprise": 0.3,
+    "Disgust": 0.5,
+    "Fear": 0.2
+  },
+  "hamming_loss": 0.3381119563097328,
+  "always_happy_macro_f1": 0.12730560578661845,
+  "always_negative_macro_f1": 0.0,
+  "seed": 42,
+  "checkpoint_epoch": 3,
+  "best_val_macro_f1_at_selection": 0.4198576006792895,
+  "val_macro_f1_with_final_thresholds": 0.4198576006792895,
+  "config_name": "text_only"
+}

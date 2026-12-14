@@ -1,0 +1,29 @@
+# Diagnosis probe: vision token only. Question in DIAGNOSIS.md.
+# Identical to configs/control.yaml except for the one change
+# the probe is testing, so the comparison stays clean.
+name: "vision_only"
+train_sources: ["mosei_train"]
+val_source: "mosei_val"
+test_source: "mosei_test"
+secondary_test_source: "meld_test"
+seeds: [42, 7, 123]
+pos_weight_mode: "sqrt"
+model:
+  d_model: 256
+  nhead: 8
+  num_layers: 4
+  dropout: 0.3
+  modality_dropout_p: 0.3
+  n_classes: 6
+  modalities: ["vision"]
+train:
+  epochs: 100
+  early_stopping_patience: 15
+  scheduler_patience: 5
+  lr: 0.0001
+  weight_decay: 0.01
+  batch_size: 64
+  grad_clip: 1.0
+eval:
+  bootstrap_resamples: 2000
+  bootstrap_seed: 20261127
