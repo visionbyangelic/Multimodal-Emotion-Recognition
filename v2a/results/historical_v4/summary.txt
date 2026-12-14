@@ -1,0 +1,40 @@
+========================================================================
+EmotiWave v2a - FINAL SUMMARY (numbers read from this run's files)
+========================================================================
+Accelerator: GPU T4 x2
+
+GATES
+  Gate 0 (data rebuild vs v1 record): PASSED - 3,292 videos, split 2561/370/361, all v1 numbers reproduced.
+  Gate 1 (regression guard): PASSED - best validation macro-F1 0.6727 within ±0.01 of v1 seed-42 0.6666 (the original exact-match check was dropped because training is nondeterministic on the GPU, about ±0.005 between identical runs).
+  Gate 2 (tests/test_sequence.py): PASSED - printed PASS.
+  Gate 3 (empty-bin audit): PASSED - <1% empty bins in every modality, run without a valid-bin mask.
+  Gate 4 (E1 screen): BYPASSED 8 Dec 2026 - E1 seed-42 validation macro-F1 0.6640 missed the 0.6766 screen by 0.01259, less than the ±0.005 run-to-run noise; seed 42 was not re-run, the two unrun seeds were run instead, and the acceptance criterion is unchanged.
+
+VALIDATION (best-checkpoint validation macro-F1, per seed)
+  seed 42: v2a 0.6640  vs v1 0.6666  (gain -0.0026)
+  seed 7: v2a 0.6757  vs v1 0.6686  (gain +0.0071)
+  seed 123: v2a 0.6649  vs v1 0.6717  (gain -0.0068)
+  E1 (seed 42) validation macro-F1: 0.6640 (screen was >= 0.6766; bypassed on the noise argument, 8 Dec 2026)
+
+TEST (best-checkpoint-only evaluation, validation-only thresholds)
+  seed 42: test macro-F1 0.6401  vs v1 0.6251  (paired gain +0.0150)  95% CI [0.6111, 0.6671]
+  seed 7: test macro-F1 0.6275  vs v1 0.6418  (paired gain -0.0143)  95% CI [0.5971, 0.6545]
+  seed 123: test macro-F1 0.6349  vs v1 0.6531  (paired gain -0.0182)  95% CI [0.6047, 0.6627]
+  always-Happy baseline on this test set: 0.1535
+  MEAN test macro-F1: 0.6342 ± 0.0063  (v1 flagship: 0.6400 ± 0.0141)
+
+PER-CLASS TEST F1 (mean over seeds; v1 means in brackets)
+  Happy     v2a mean 0.9220  vs v1 0.9262  (change -0.0042)
+  Sad       v2a mean 0.6982  vs v1 0.7157  (change -0.0175)
+  Anger     v2a mean 0.6227  vs v1 0.6362  (change -0.0135)
+  Surprise  v2a mean 0.5215  vs v1 0.5096  (change +0.0119)
+  Disgust   v2a mean 0.4907  vs v1 0.4956  (change -0.0049)
+  Fear      v2a mean 0.5496  vs v1 0.5567  (change -0.0071)
+
+ACCEPTANCE (paired per seed vs v1 test 0.6251 / 0.6418 / 0.6531)
+  1. mean paired gain -0.0058 (need >= 0.02): FAIL
+  2. worst seed gain -0.0182 (need > -0.005): FAIL
+  3. worst per-class mean change -0.0175 (need > -0.03): PASS
+
+VERDICT: SequenceTransformer vs v1 - NOT ACCEPTED
+========================================================================

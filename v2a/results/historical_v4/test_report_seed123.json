@@ -1,0 +1,115 @@
+{
+  "split": "test",
+  "n": 361,
+  "thresholds": {
+    "Happy": 0.1,
+    "Sad": 0.25,
+    "Anger": 0.35,
+    "Surprise": 0.35,
+    "Disgust": 0.35,
+    "Fear": 0.4
+  },
+  "macro_f1": 0.6349,
+  "per_class": [
+    {
+      "emotion": "Happy",
+      "precision": 0.8599,
+      "recall": 0.9968,
+      "f1": 0.9233,
+      "support": 308,
+      "tp": 307,
+      "fp": 50,
+      "fn": 1
+    },
+    {
+      "emotion": "Sad",
+      "precision": 0.5739,
+      "recall": 0.849,
+      "f1": 0.6849,
+      "support": 192,
+      "tp": 163,
+      "fp": 121,
+      "fn": 29
+    },
+    {
+      "emotion": "Anger",
+      "precision": 0.5585,
+      "recall": 0.7,
+      "f1": 0.6213,
+      "support": 150,
+      "tp": 105,
+      "fp": 83,
+      "fn": 45
+    },
+    {
+      "emotion": "Surprise",
+      "precision": 0.3973,
+      "recall": 0.7632,
+      "f1": 0.5225,
+      "support": 114,
+      "tp": 87,
+      "fp": 132,
+      "fn": 27
+    },
+    {
+      "emotion": "Disgust",
+      "precision": 0.4245,
+      "recall": 0.602,
+      "f1": 0.4979,
+      "support": 98,
+      "tp": 59,
+      "fp": 80,
+      "fn": 39
+    },
+    {
+      "emotion": "Fear",
+      "precision": 0.4245,
+      "recall": 0.8194,
+      "f1": 0.5592,
+      "support": 144,
+      "tp": 118,
+      "fp": 160,
+      "fn": 26
+    }
+  ],
+  "hamming_loss": 0.3661,
+  "baselines": {
+    "always_happy_macro_f1": 0.15346287992027904,
+    "always_negative_macro_f1": 0.0
+  },
+  "bootstrap_ci_95": {
+    "macro_f1": [
+      0.6047,
+      0.6627
+    ],
+    "per_class": {
+      "Happy": [
+        0.9018,
+        0.9443
+      ],
+      "Sad": [
+        0.6332,
+        0.7295
+      ],
+      "Anger": [
+        0.5569,
+        0.6811
+      ],
+      "Surprise": [
+        0.4537,
+        0.5872
+      ],
+      "Disgust": [
+        0.4188,
+        0.5746
+      ],
+      "Fear": [
+        0.4988,
+        0.6123
+      ]
+    }
+  },
+  "checkpoint": "runs/seq_seed123/best.pt",
+  "checkpoint_epoch": 24,
+  "seed": 123
+}

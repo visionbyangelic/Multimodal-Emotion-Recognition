@@ -1,0 +1,115 @@
+{
+  "split": "test",
+  "n": 361,
+  "thresholds": {
+    "Happy": 0.05,
+    "Sad": 0.2,
+    "Anger": 0.2,
+    "Surprise": 0.3,
+    "Disgust": 0.3,
+    "Fear": 0.45
+  },
+  "macro_f1": 0.6275,
+  "per_class": [
+    {
+      "emotion": "Happy",
+      "precision": 0.8532,
+      "recall": 1.0,
+      "f1": 0.9208,
+      "support": 308,
+      "tp": 308,
+      "fp": 53,
+      "fn": 0
+    },
+    {
+      "emotion": "Sad",
+      "precision": 0.5943,
+      "recall": 0.8698,
+      "f1": 0.7061,
+      "support": 192,
+      "tp": 167,
+      "fp": 114,
+      "fn": 25
+    },
+    {
+      "emotion": "Anger",
+      "precision": 0.5019,
+      "recall": 0.8667,
+      "f1": 0.6357,
+      "support": 150,
+      "tp": 130,
+      "fp": 129,
+      "fn": 20
+    },
+    {
+      "emotion": "Surprise",
+      "precision": 0.3981,
+      "recall": 0.7193,
+      "f1": 0.5125,
+      "support": 114,
+      "tp": 82,
+      "fp": 124,
+      "fn": 32
+    },
+    {
+      "emotion": "Disgust",
+      "precision": 0.4029,
+      "recall": 0.5714,
+      "f1": 0.4726,
+      "support": 98,
+      "tp": 56,
+      "fp": 83,
+      "fn": 42
+    },
+    {
+      "emotion": "Fear",
+      "precision": 0.4375,
+      "recall": 0.6319,
+      "f1": 0.517,
+      "support": 144,
+      "tp": 91,
+      "fp": 117,
+      "fn": 53
+    }
+  ],
+  "hamming_loss": 0.3657,
+  "baselines": {
+    "always_happy_macro_f1": 0.15346287992027904,
+    "always_negative_macro_f1": 0.0
+  },
+  "bootstrap_ci_95": {
+    "macro_f1": [
+      0.5971,
+      0.6545
+    ],
+    "per_class": {
+      "Happy": [
+        0.8994,
+        0.9429
+      ],
+      "Sad": [
+        0.6579,
+        0.751
+      ],
+      "Anger": [
+        0.5785,
+        0.6887
+      ],
+      "Surprise": [
+        0.4444,
+        0.5778
+      ],
+      "Disgust": [
+        0.3911,
+        0.5482
+      ],
+      "Fear": [
+        0.4518,
+        0.5778
+      ]
+    }
+  },
+  "checkpoint": "runs/seq_seed7/best.pt",
+  "checkpoint_epoch": 28,
+  "seed": 7
+}

@@ -1,0 +1,115 @@
+{
+  "split": "test",
+  "n": 361,
+  "thresholds": {
+    "Happy": 0.1,
+    "Sad": 0.35,
+    "Anger": 0.4,
+    "Surprise": 0.3,
+    "Disgust": 0.3,
+    "Fear": 0.4
+  },
+  "macro_f1": 0.6401,
+  "per_class": [
+    {
+      "emotion": "Happy",
+      "precision": 0.8575,
+      "recall": 0.9968,
+      "f1": 0.9219,
+      "support": 308,
+      "tp": 307,
+      "fp": 51,
+      "fn": 1
+    },
+    {
+      "emotion": "Sad",
+      "precision": 0.5957,
+      "recall": 0.8594,
+      "f1": 0.7036,
+      "support": 192,
+      "tp": 165,
+      "fp": 112,
+      "fn": 27
+    },
+    {
+      "emotion": "Anger",
+      "precision": 0.569,
+      "recall": 0.66,
+      "f1": 0.6111,
+      "support": 150,
+      "tp": 99,
+      "fp": 75,
+      "fn": 51
+    },
+    {
+      "emotion": "Surprise",
+      "precision": 0.3808,
+      "recall": 0.8684,
+      "f1": 0.5294,
+      "support": 114,
+      "tp": 99,
+      "fp": 161,
+      "fn": 15
+    },
+    {
+      "emotion": "Disgust",
+      "precision": 0.3684,
+      "recall": 0.7857,
+      "f1": 0.5016,
+      "support": 98,
+      "tp": 77,
+      "fp": 132,
+      "fn": 21
+    },
+    {
+      "emotion": "Fear",
+      "precision": 0.4291,
+      "recall": 0.8611,
+      "f1": 0.5727,
+      "support": 144,
+      "tp": 124,
+      "fp": 165,
+      "fn": 20
+    }
+  ],
+  "hamming_loss": 0.3837,
+  "baselines": {
+    "always_happy_macro_f1": 0.15346287992027904,
+    "always_negative_macro_f1": 0.0
+  },
+  "bootstrap_ci_95": {
+    "macro_f1": [
+      0.6111,
+      0.6671
+    ],
+    "per_class": {
+      "Happy": [
+        0.9008,
+        0.9429
+      ],
+      "Sad": [
+        0.6534,
+        0.7485
+      ],
+      "Anger": [
+        0.5465,
+        0.6723
+      ],
+      "Surprise": [
+        0.4686,
+        0.5865
+      ],
+      "Disgust": [
+        0.4291,
+        0.5698
+      ],
+      "Fear": [
+        0.5164,
+        0.6253
+      ]
+    }
+  },
+  "checkpoint": "runs/seq_seed42/best.pt",
+  "checkpoint_epoch": 22,
+  "seed": 42
+}
