@@ -1,0 +1,37 @@
+{
+  "seeds": [
+    7,
+    42,
+    123
+  ],
+  "paired_gains": {
+    "7": -0.0007248356153021218,
+    "42": -0.013264923147431551,
+    "123": 0.006788763995473623
+  },
+  "mean_paired_gain": -0.002400331589086683,
+  "worst_seed_gain": -0.013264923147431551,
+  "per_emotion_mean_change": {
+    "Happy": -0.0020601664998812774,
+    "Sad": -0.003995603952035298,
+    "Anger": 0.02554917673078605,
+    "Surprise": 0.002246501481549923,
+    "Disgust": -0.030465331345560343,
+    "Fear": -0.005676565949378931
+  },
+  "worst_emotion_change": -0.030465331345560343,
+  "checks": {
+    "mean_paired_gain_at_least_0.02": false,
+    "no_seed_worse_than_-0.005": false,
+    "no_emotion_down_more_than_0.03": false
+  },
+  "accepted": false,
+  "control_mean_macro_f1": 0.3873113949673839,
+  "combined_mean_macro_f1": 0.3849110633782973,
+  "v1_flagship_indicative_only": {
+    "v1_macro_f1": 0.64,
+    "control_mean_minus_v1": -0.2526886050326161,
+    "combined_mean_minus_v1": -0.25508893662170273,
+    "caveat": "v1: 361 videos, pooled .csd features. v2b: 1,709 surviving MOSEI test segments, native features. Indicative only, not paired."
+  }
+}

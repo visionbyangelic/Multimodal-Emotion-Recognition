@@ -1,0 +1,75 @@
+{
+  "n": 1709,
+  "macro_f1": 0.3940209028677086,
+  "bootstrap_ci_95": [
+    0.3709685720428431,
+    0.4166804930629459
+  ],
+  "per_class_f1": {
+    "Happy": 0.7752675386444708,
+    "Sad": 0.4100418410041841,
+    "Anger": 0.3219954648526077,
+    "Surprise": 0.2795698924731183,
+    "Disgust": 0.3177570093457944,
+    "Fear": 0.25949367088607594
+  },
+  "supports": {
+    "Happy": 1056,
+    "Sad": 343,
+    "Anger": 242,
+    "Surprise": 136,
+    "Disgust": 131,
+    "Fear": 172
+  },
+  "thresholds": {
+    "Happy": 0.45,
+    "Sad": 0.3,
+    "Anger": 0.35,
+    "Surprise": 0.3,
+    "Disgust": 0.35,
+    "Fear": 0.25
+  },
+  "hamming_loss": 0.25287692607762824,
+  "always_happy_macro_f1": 0.12730560578661845,
+  "always_negative_macro_f1": 0.0,
+  "seed": 42,
+  "checkpoint_epoch": 6,
+  "best_val_macro_f1_at_selection": 0.4243381719344909,
+  "val_macro_f1_with_final_thresholds": 0.4243381719344909,
+  "config_name": "control",
+  "secondary_meld_test": {
+    "n": 2610,
+    "macro_f1": 0.1646249684191717,
+    "bootstrap_ci_95": [
+      0.14792794510583085,
+      0.18072042230314087
+    ],
+    "per_class_f1": {
+      "Happy": 0.27441540577716644,
+      "Sad": 0.22660098522167485,
+      "Anger": 0.16379310344827586,
+      "Surprise": 0.14336075205640425,
+      "Disgust": 0.09865470852017938,
+      "Fear": 0.08092485549132947
+    },
+    "supports": {
+      "Happy": 402,
+      "Sad": 208,
+      "Anger": 345,
+      "Surprise": 281,
+      "Disgust": 68,
+      "Fear": 50
+    },
+    "thresholds": {
+      "Happy": 0.45,
+      "Sad": 0.3,
+      "Anger": 0.35,
+      "Surprise": 0.3,
+      "Disgust": 0.35,
+      "Fear": 0.25
+    },
+    "hamming_loss": 0.2591315453384419,
+    "always_happy_macro_f1": 0.04448871181938912,
+    "always_negative_macro_f1": 0.0
+  }
+}
